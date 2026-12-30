@@ -80,7 +80,7 @@
 		"eslint-plugin-vue": "^10.7.0",
 		"glob": "^11.1.0",
 		"globals": "^17.3.0",
-		"happy-dom": "^20.5.0",
+		"happy-dom": "^21.0.4",
 		"naive-ui": "^2.43.2",
 		"ora": "^9.2.0",
 		"prettier": "^3.8.1",
